@@ -1,5 +1,8 @@
-To get the usb-tethered internet to work (in debian) with mark's android, run this command:
- sudo route add default gw 192.168.42.129
+to get usb tethering to work:
+step 1:enable usb tethering on your android phone
+step 2: connect phone to epia board with a usb cable
 
-https://wiki.archlinux.org/index.php/Android_tethering#USB_tethering_with_OpenVPN
-is this doable?
+
+if there's no gateway ip:
+#sudo route add default gw 192.168.42.129
+
