@@ -4,5 +4,5 @@ step 2: connect phone to epia board with a usb cable
 
 
 if there's no gateway ip:
-sudo route add default gw 192.168.42.129
+sudo route add default gw 192.168.42.129 (or your phone's ip address)
 
