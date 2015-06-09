@@ -1,17 +1,16 @@
 
 
 to stream:
-this command theoretically should work but doesn't
+this command WORKS :D
 
-
-cvlc v4l2:///dev/video0:v4l2-standard=:live-caching=300:sout=#transcode{vcodec=WMV2,vb=800,acodec=wma2,ab=128,channels=2,samplerate=44100}:http{dst=:8080/stream.wmv} :sout-keep
+$ cvlc v4l:///dev/video0 --sout '#transcode{vcodec=mp4v,vb=800,acodec=mpga,ab=128}:standard{access=http,mux=ts,dst=:8080}' 
 
 
 
 to receive:
-$ vlc http://192.168.1.201:8080/stream.wmv
+$ vlc http://192.168.1.201:8080
 
 
 
 *check that the webcam is video0 with:
-ls /dev/video*
+$ls /dev/video*
