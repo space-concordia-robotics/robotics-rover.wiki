@@ -13,4 +13,5 @@ to receive:
 
 
 *check that the webcam is video0 with:
+
 `$ls /dev/video*`
