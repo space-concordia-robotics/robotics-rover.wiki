@@ -3,7 +3,7 @@
 to stream:
 this command WORKS :D
 
-`$ cvlc v4l:///dev/video0 --sout '#transcode{vcodec=mp4v,vb=800,acodec=mpga,ab=128}:standard{access=http,mux=ts,dst=:8080}' `
+`$ cvlc v4l:///dev/video0 --sout '#transcode{vcodec=mp4v,vb=2500,acodec=mpga,ab=128}:standard{access=http,mux=ts,dst=:8080}' `
 
 
 
