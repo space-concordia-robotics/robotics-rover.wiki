@@ -3,7 +3,9 @@
 to stream:
 this command WORKS :D
 
-`$ cvlc v4l:///dev/video0 --sout '#transcode{vcodec=mp4v,vb=2500,acodec=mpga,ab=128}:standard{access=http,mux=ts,dst=:8080}' `
+`$ cvlc v4l:///dev/video0 --sout '#transcode{vcodec=WMV2,vb=1500}:standard{access=http,mux=ts,dst=:8080}'
+
+Ignore the wall of errors, it's fine.
 
 
 
@@ -12,6 +14,4 @@ to receive:
 
 
 
-*check that the webcam is video0 with:
-
-`$ls /dev/video*`
+*make sure you have the right ip and video source
