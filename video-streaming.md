@@ -3,7 +3,7 @@
 to stream:
 this command WORKS :D
 
-`$ cvlc v4l:///dev/video0 --sout '#transcode{vcodec=WMV2,vb=1500}:standard{access=http,mux=ts,dst=:8080}'
+`$ cvlc v4l:///dev/video0 --sout '#transcode{vcodec=WMV2,vb=1500}:standard{access=http,mux=ts,dst=:8080}'`
 
 Ignore the wall of errors, it's fine.
 
