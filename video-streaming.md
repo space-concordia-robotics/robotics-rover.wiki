@@ -1,17 +1,7 @@
 
 
 to stream:
-this command WORKS :D
-
-`$ cvlc v4l:///dev/video0 --sout '#transcode{vcodec=WMV2,vb=1500}:standard{access=http,mux=ts,dst=:8080}'`
-
-Ignore the wall of errors, it's fine.
-
-
+We're using an mjpg streaming program. Start it using the --startvid and --stopvid commands normally (these have support for eventual multiple cameras.)
 
 to receive:
-`$ vlc http://192.168.1.201:8080`
-
-
-
-*make sure you have the right ip and video source
+`http://[server host]:[server port]/?action=stream` as an mjpg
